@@ -2,14 +2,14 @@
 
 > Now/Here Studio builds the systems agencies and service businesses run on, so the work no longer lives in a few people's heads.
 
-Now/Here Studio is a one-person studio founded by Sandra Ebirim. She builds operations systems for agencies and service businesses: documenting the work that lives in a few people's heads, connecting the tools they already use, and building the product or process that does not exist yet.
+Now/Here Studio is a one-person studio founded by Sandra Ebirim. She builds operations systems for agencies and service businesses: documenting the work that lives in a few people's heads, building AI agents on the tools they already use, and building the product or process that does not exist yet.
 
 The studio does not do marketing, ad campaigns, or work that needs a team of ten. A build is a fixed-scope project with one price up front. Run is a monthly fee to keep the system working, with a weekly plain-English summary. The first look at a workflow is free.
 
 ## Offers
 
-- Document and automate: processes, a knowledge base the team can ask, and automations for repeat work.
-- Streamline and combine: the tools a team already uses pass the work along, without retyping.
+- Ops: documenting how the work actually runs, so it no longer lives in a few people's heads.
+- AI agents: agents that connect the tools a team already uses, do the repeat work, answer from the team's own rules, and flag what needs attention.
 - Build new: the product or process that does not exist yet, on top of the tools already in use.
 
 ## Work
